@@ -1,10 +1,18 @@
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/competitor-research/?utm_source=github&utm_medium=readme&utm_campaign=competitor-research-playbook"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill competitor-research-playbook` · Free tool: [Growth diagnostic](https://tools.gingiris.com/tools/growth-diagnostic/?utm_source=github&utm_medium=readme&utm_campaign=competitor-research-playbook) · [Skill page](https://tools.gingiris.com/skills/competitor-research/?utm_source=github&utm_medium=readme&utm_campaign=competitor-research-playbook) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 # 🔬 Competitor Research & Growth Flywheel Playbook
 
 > **Reverse-engineer how a competitor actually grew — from Wayback Machine website archaeology to X/Twitter propagation-chain mapping to 6-stage growth flywheel scoring.** Distilled from 150+ AI startup competitive analyses, including the full Lovable case study (4.3M views, 229K launch-day impressions). By Iris (生姜 Iris), ex-COO @ AFFiNE.
 
 **[English](#english) | [中文](#中文)**
 
-> 📌 **Distribution mirror.** Canonical, continuously updated source: **[gingiris-skills/skills/competitor-research-playbook](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/competitor-research-playbook)** · Quick-strike variant: [gr-competitor](https://github.com/Gingiris-1031/gr-competitor) · Site: [gingiris.tools](https://gingiris.tools)
+> 📌 **Distribution mirror.** Canonical, continuously updated source: **[gingiris-skills/skills/competitor-research-playbook](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/competitor-research-playbook)** · Quick-strike variant: [gr-competitor](https://github.com/Gingiris-1031/gr-competitor) · Site: [tools.gingiris.com](https://tools.gingiris.com)
 
 ## 📦 Install
 
@@ -65,4 +73,4 @@ MIT-0 — free to use, modify, and redistribute. No attribution required.
 
 ---
 
-*By Iris (生姜 Iris) · ex-COO @ AFFiNE · More playbooks: [gingiris.tools](https://gingiris.tools) · [ClawHub](https://clawhub.ai/gingiris-1031)*
+*By Iris (生姜 Iris) · ex-COO @ AFFiNE · More playbooks: [tools.gingiris.com](https://tools.gingiris.com) · [ClawHub](https://clawhub.ai/gingiris-1031)*
